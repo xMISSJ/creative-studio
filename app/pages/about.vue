@@ -28,6 +28,28 @@ const memoryWords = computed(() =>
     meaning: memoryWordMeanings.value[index] ?? '',
   })),
 )
+
+/** Moomin, golden retriever: Dec 19, 2025 */
+const MOOMIN_BORN = { year: 2025, month: 11, day: 19 } as const
+
+const moominAge = computed(() => {
+  void locale.value
+  const now = new Date()
+  let years = now.getFullYear() - MOOMIN_BORN.year
+  let months = now.getMonth() - MOOMIN_BORN.month
+  if (now.getDate() < MOOMIN_BORN.day) months -= 1
+  if (months < 0) {
+    years -= 1
+    months += 12
+  }
+  if (years <= 0) {
+    return t('about.logoAgeMonths', { n: Math.max(0, months) })
+  }
+  if (years === 1) {
+    return t('about.logoAgeYear')
+  }
+  return t('about.logoAgeYears', { n: years })
+})
 </script>
 
 <template>
@@ -131,7 +153,17 @@ const memoryWords = computed(() =>
           </div>
         </div>
 
-        <div class="mt-10 clear-both">
+        <div class="mt-14 clear-both border-t border-line pt-12 sm:mt-16 sm:pt-14">
+          <h2 class="display-title text-3xl text-ink sm:text-4xl">{{ t('about.logoTitle') }}</h2>
+          <div class="mt-6 space-y-5 text-lg leading-relaxed text-muted">
+            <p>{{ t('about.logoMeet', { age: moominAge }) }}</p>
+            <p>{{ t('about.logoContrast') }}</p>
+            <p>{{ t('about.logoButterfly') }}</p>
+            <p>{{ t('about.logoClose') }}</p>
+          </div>
+        </div>
+
+        <div class="mt-10">
           <NuxtLinkLocale class="btn btn-primary" to="/shop">{{ t('about.shop') }}</NuxtLinkLocale>
         </div>
       </div>

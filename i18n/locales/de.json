@@ -284,6 +284,14 @@
     "nameClose": "Mit {subtitle} ({name}) möchte ich meine Liebe zur Kunst teilen und immer eine kleine Erinnerung an meinen Papa bewahren.",
     "dadAlt": "Ein Foto von mir mit meinem Papa",
     "dadCaption": "Ich und Papa",
+    "logoTitle": "Der Hund und der Schmetterling",
+    "logoMeet": "Der Hund im Logo ist mein Golden Retriever, Moomin. Er ist {age}.",
+    "logoContrast": "Ich bekam Moomin, als mein Papa krank war. Etwa acht Monate später verstarb mein Papa, und der Welpe war noch da. Dieser Kontrast lebt im Logo: ein neues Leben neben einem schweren Abschied. Freude und Trauer, im selben Bild.",
+    "logoButterfly": "Der Schmetterling steht für meinen Papa. Ich zeichnete ihn zu Moomin, damit das Zeichen beide hält: den Welpen, der mir hilft, die Trauer zu tragen, und eine sanfte Erinnerung an den Menschen, den ich vermisse. Im Logo bleiben sie nah beieinander, so wie sie in meinem Leben verwoben sind.",
+    "logoClose": "Zusammen sind sie die größte Inspiration hinter dieser Website. Jede Seite, die ich mache, trägt ein wenig von dieser Liebe.",
+    "logoAgeMonths": "{n} Monate alt",
+    "logoAgeYear": "1 Jahr alt",
+    "logoAgeYears": "{n} Jahre alt",
     "shop": "Die Bücher ansehen"
   },
   "auth": {

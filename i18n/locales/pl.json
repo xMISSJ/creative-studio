@@ -284,6 +284,14 @@
     "nameClose": "Przez {subtitle} ({name}) chcę dzielić miłość do sztuki i zawsze zachować małe przypomnienie o moim tacie.",
     "dadAlt": "Zdjęcie mnie z tatą",
     "dadCaption": "Ja i tata",
+    "logoTitle": "Pies i motyl",
+    "logoMeet": "Pies w logo to mój golden retriever, Moomin. Ma {age}.",
+    "logoContrast": "Przyjąłam Moomina, gdy tata chorował. Około osiem miesięcy później tata odszedł, a szczeniak nadal tu był. Ten kontrast żyje w logo: nowe życie obok trudnego pożegnania. Radość i żałoba w tej samej ramie.",
+    "logoButterfly": "Motyl oznacza mojego tatę. Narysowałam go z Moominem, żeby znak trzymał ich obu: szczeniaka, który pomaga mi nieść żałobę, i miękką pamiątkę osoby, za którą tęsknię. W logo zostają blisko, tak jak są spleceni w moim życiu.",
+    "logoClose": "Razem są największą inspiracją stojącą za tą stroną. Każda strona, którą tworzę, niesie odrobinę tej miłości.",
+    "logoAgeMonths": "{n} miesięcy",
+    "logoAgeYear": "1 rok",
+    "logoAgeYears": "{n} lat",
     "shop": "Zobacz książki"
   },
   "auth": {

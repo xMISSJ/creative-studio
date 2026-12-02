@@ -284,6 +284,14 @@
     "nameClose": "À travers {subtitle} ({name}), je veux partager mon amour de l’art, et toujours garder un petit rappel de mon père.",
     "dadAlt": "Une photo de moi avec mon père",
     "dadCaption": "Moi et Papa",
+    "logoTitle": "Le chien et le papillon",
+    "logoMeet": "Le chien du logo est mon golden retriever, Moomin. Il a {age}.",
+    "logoContrast": "J’ai accueilli Moomin pendant que mon père était malade. Environ huit mois plus tard, mon père est parti, et le chiot était toujours là. Ce contraste habite le logo: une nouvelle vie à côté d’un adieu difficile. La joie et le deuil, dans le même cadre.",
+    "logoButterfly": "Le papillon représente mon père. Je l’ai dessiné avec Moomin pour que la marque les tienne tous les deux: le chiot qui m’aide à porter le deuil, et un doux rappel de la personne qui me manque. Dans le logo, ils restent proches, comme ils sont entrelacés dans ma vie.",
+    "logoClose": "Ensemble, ils sont la plus grande inspiration derrière ce site. Chaque page que je crée porte un peu de cet amour.",
+    "logoAgeMonths": "{n} mois",
+    "logoAgeYear": "1 an",
+    "logoAgeYears": "{n} ans",
     "shop": "Voir les livres"
   },
   "auth": {

@@ -412,6 +412,14 @@
     "nameClose": "Through {subtitle} ({name}), I want to share my love for art, and always keep a little reminder of my dad.",
     "dadAlt": "A photo of me with my dad",
     "dadCaption": "Me and Dad",
+    "logoTitle": "The dog and the butterfly",
+    "logoMeet": "The dog in the logo is my golden retriever, Moomin. He is {age}.",
+    "logoContrast": "I got Moomin when my dad was sick. About eight months later, my dad passed away, and the puppy was still here. That contrast lives in the logo: a new life arriving beside a hard goodbye. Joy and grief, sharing the same frame.",
+    "logoButterfly": "The butterfly stands for my dad. I drew it with Moomin so the mark would hold both of them: the pup who helps me carry the grief, and a soft reminder of the person I miss. In the logo they stay close, the way they are intertwined in my life.",
+    "logoClose": "Together they are the biggest inspiration behind this website. Every page I make holds a little of that love.",
+    "logoAgeMonths": "{n} months old",
+    "logoAgeYear": "1 year old",
+    "logoAgeYears": "{n} years old",
     "shop": "See the books"
   },
   "auth": {

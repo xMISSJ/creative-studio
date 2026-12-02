@@ -284,6 +284,14 @@
     "nameClose": "A traves de {subtitle} ({name}), quiero compartir mi amor por el arte, y siempre guardar un pequeno recordatorio de mi papa.",
     "dadAlt": "Una foto mia con mi papa",
     "dadCaption": "Yo y papa",
+    "logoTitle": "El perro y la mariposa",
+    "logoMeet": "El perro del logo es mi golden retriever, Moomin. Tiene {age}.",
+    "logoContrast": "Conseguí a Moomin cuando mi papá estaba enfermo. Unos ocho meses después, mi papá falleció, y el cachorro seguía aquí. Ese contraste vive en el logo: una vida nueva junto a una despedida dura. Alegría y duelo, en el mismo marco.",
+    "logoButterfly": "La mariposa representa a mi papá. La dibujé con Moomin para que la marca los sostuviera a los dos: el cachorro que me ayuda a llevar el duelo, y un recuerdo suave de la persona que echo de menos. En el logo se quedan cerca, como están entrelazados en mi vida.",
+    "logoClose": "Juntos son la mayor inspiración detrás de este sitio. Cada página que hago guarda un poco de ese amor.",
+    "logoAgeMonths": "{n} meses",
+    "logoAgeYear": "1 año",
+    "logoAgeYears": "{n} años",
     "shop": "Ver los libros"
   },
   "auth": {

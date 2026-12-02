@@ -284,6 +284,14 @@
     "nameClose": "Via {subtitle} ({name}) wil ik mijn liefde voor kunst delen, en altijd een kleine herinnering aan mijn vader bewaren.",
     "dadAlt": "Een foto van mij met mijn vader",
     "dadCaption": "Ik en vader",
+    "logoTitle": "De hond en de vlinder",
+    "logoMeet": "De hond in het logo is mijn golden retriever, Moomin. Hij is {age}.",
+    "logoContrast": "Ik kreeg Moomin toen mijn vader ziek was. Ongeveer acht maanden later overleed mijn vader, en het pupje was er nog. Dat contrast zit in het logo: een nieuw leven naast een hard afscheid. Vreugde en rouw, in hetzelfde kader.",
+    "logoButterfly": "De vlinder staat voor mijn vader. Ik tekende hem bij Moomin zodat het teken hen allebei zou vasthouden: de pup die me helpt de rouw te dragen, en een zachte herinnering aan de persoon die ik mis. In het logo blijven ze dicht bij elkaar, zoals ze verweven zijn in mijn leven.",
+    "logoClose": "Samen zijn zij de grootste inspiratie achter deze website. Elke pagina die ik maak draagt een beetje van die liefde.",
+    "logoAgeMonths": "{n} maanden oud",
+    "logoAgeYear": "1 jaar oud",
+    "logoAgeYears": "{n} jaar oud",
     "shop": "Bekijk de boeken"
   },
   "auth": {
