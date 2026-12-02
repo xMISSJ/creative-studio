@@ -26,6 +26,7 @@ onBeforeUnmount(() => {
         <main id="main" class="flex-1">
           <slot />
         </main>
+        <CharacterLineUp />
         <AppFooter />
       </div>
     </div>

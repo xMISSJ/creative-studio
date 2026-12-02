@@ -337,7 +337,8 @@
     "account": "Cuenta",
     "note": "El buzon del estudio abre con el pago. Hasta entonces, {email} es solo un marcador.",
     "rights": "© {year} {name}",
-    "legal": "Políticas"
+    "legal": "Políticas",
+    "lineUpAlt": "Lindos animalitos caminando en fila: un ganso, un pájaro, una alpaca, un patito y un capibara con un pollito en la cabeza"
   },
   "error": {
     "title": "Este camino se desvio",

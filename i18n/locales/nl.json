@@ -337,7 +337,8 @@
     "account": "Account",
     "note": "De studio-inbox opent samen met afrekenen. Tot die tijd is {email} alleen een placeholder.",
     "rights": "© {year} {name}",
-    "legal": "Beleid"
+    "legal": "Beleid",
+    "lineUpAlt": "Lieve dierenvriendjes die in een rij lopen: een gans, een vogeltje, een alpaca, een eendje en een capybara met een kuikentje op het hoofd"
   },
   "error": {
     "title": "Dit pad is verdwaald",

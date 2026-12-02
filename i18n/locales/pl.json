@@ -337,7 +337,8 @@
     "account": "Konto",
     "note": "Skrzynka studia otworzy się razem z kasą. Do tego czasu {email} jest tylko wypełniaczem.",
     "rights": "© {year} {name}",
-    "legal": "Zasady"
+    "legal": "Zasady",
+    "lineUpAlt": "Urocze zwierzątka idące w szeregu: gęś, ptaszek, alpaka, kaczuszka i kapibara z kurczątkiem na głowie"
   },
   "error": {
     "title": "Ta ścieżka gdzieś zboczyła",

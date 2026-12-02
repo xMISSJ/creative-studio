@@ -337,7 +337,8 @@
     "account": "Compte",
     "note": "La boîte du studio s’ouvre avec le paiement. Jusque-là, {email} n’est qu’un espace réservé.",
     "rights": "© {year} {name}",
-    "legal": "Politiques"
+    "legal": "Politiques",
+    "lineUpAlt": "De mignons animaux amis qui marchent en file: une oie, un oiseau, un alpaga, un caneton et un capybara avec un poussin sur la tête"
   },
   "error": {
     "title": "Ce chemin s’est égaré",

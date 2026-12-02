@@ -465,7 +465,8 @@
     "account": "Account",
     "note": "The studio inbox opens with checkout. Until then, {email} is only a placeholder.",
     "rights": "© {year} {name}",
-    "legal": "Policies"
+    "legal": "Policies",
+    "lineUpAlt": "Cute animal friends walking in a line: a goose, a bird, an alpaca, a duckling, and a capybara with a chick on its head"
   },
   "error": {
     "title": "This path wandered off",

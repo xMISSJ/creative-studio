@@ -22,7 +22,7 @@ const art = usePublicAsset('/art/characters-drawing-desk.png')
         :src="art"
         :alt="t('home.deskMomentAlt')"
         width="1507"
-        height="941"
+        height="943"
         decoding="async"
         loading="lazy"
       >

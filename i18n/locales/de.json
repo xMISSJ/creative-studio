@@ -337,7 +337,8 @@
     "account": "Konto",
     "note": "Der Studio-Posteingang öffnet mit der Kasse. Bis dahin ist {email} nur ein Platzhalter.",
     "rights": "© {year} {name}",
-    "legal": "Richtlinien"
+    "legal": "Richtlinien",
+    "lineUpAlt": "Süße Tierfreunde in einer Reihe: eine Gans, ein Vogel, ein Alpaka, ein Entlein und ein Capybara mit einem Küken auf dem Kopf"
   },
   "error": {
     "title": "Dieser Pfad ist abgewichen",
